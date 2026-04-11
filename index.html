@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Labs México | Laboratorios de Realidad Virtual para Educación Superior</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-text">VR</span>Labs México
+            </a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#soluciones">Soluciones</a></li>
+                <li><a href="#casos-uso">Casos de Uso</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacto" class="cta-btn">Agendar Demo</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1920&q=80');">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Transforma el aprendizaje con Realidad Virtual</h1>
+                <p>Implementa laboratorios inmersivos que revolucionan la experiencia educativa en tu universidad. Reduce costos, aumenta la retención y prepara a tus estudiantes para el futuro.</p>
+                <a href="#contacto" class="btn btn-primary">Agenda una demo gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problema/Solución Section -->
+    <section class="section problem-solution" id="soluciones">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>El reto educativo actual</h2>
+                <p>Las instituciones enfrentan limitaciones que la tecnología VR puede resolver</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card problem-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M2 12h20M2 12l10-10 10 10"/>
+                        </svg>
+                    </div>
+                    <h3>Laboratorios costosos</h3>
+                    <p>Equipos físicos, mantenimiento constante y actualización tecnológica representan inversiones millonarias que pocas instituciones pueden sostener.</p>
+                </div>
+                <div class="card solution-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8v8M8 12h8" stroke="#00C4A7"/>
+                        </svg>
+                    </div>
+                    <h3>Acceso ilimitado</h3>
+                    <p>Un solo laboratorio VR permite prácticas ilimitadas 24/7, sin costos adicionales por uso ni desgaste de equipos físicos.</p>
+                </div>
+                <div class="card problem-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <h3>Práctica limitada</h3>
+                    <p>Los estudiantes acceden a laboratorios físicos pocas horas por semestre, limitando su desarrollo práctico y confianza.</p>
+                </div>
+                <div class="card solution-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2" stroke="#00C4A7"/>
+                        </svg>
+                    </div>
+                    <h3>Práctica infinita</h3>
+                    <p>Los estudiantes pueden repetir procedimientos cuantas veces necesiten, desde cualquier lugar, construyendo competencias sólidas.</p>
+                </div>
+                <div class="card problem-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Aprendizaje teórico</h3>
+                    <p>La desconexión entre teoría y práctica genera profesionales poco preparados para enfrentar situaciones reales.</p>
+                </div>
+                <div class="card solution-card fade-in">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3" stroke="#00C4A7"/>
+                        </svg>
+                    </div>
+                    <h3>Experiencia inmersiva</h3>
+                    <p>La VR crea entornos realistas donde los estudiantes aplican conocimientos en contextos auténticos, mejorando retención hasta un 75%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Uso Section -->
+    <section class="section casos-uso" id="casos-uso">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Soluciones por facultad</h2>
+                <p>Adaptadas a las necesidades específicas de cada área del conocimiento</p>
+            </div>
+            <div class="tabs-container fade-in">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="medicina">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                        Medicina
+                    </button>
+                    <button class="tab-btn" data-tab="ingenieria">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                        Ingeniería
+                    </button>
+                    <button class="tab-btn" data-tab="arquitectura">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-4a4 4 0 0 1 4-4 4 4 0 0 1 4 4v4"/>
+                        </svg>
+                        Arquitectura
+                    </button>
+                    <button class="tab-btn" data-tab="educacion">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                        Educación
+                    </button>
+                    <button class="tab-btn" data-tab="empresa">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                        Empresa
+                    </button>
+                </div>
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="medicina">
+                        <div class="tab-content-wrapper">
+                            <div class="tab-image">
+                                <img src="https://images.pexels.com/photos/5998478/pexels-photo-5998478.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Simulación médica con realidad virtual" loading="lazy">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Simulación médica avanzada</h3>
+                                <ul class="feature-list">
+                                    <li>Procedimientos quirúrgicos sin riesgo para pacientes</li>
+                                    <li>Anatomía interactiva en 3D</li>
+                                    <li>Emergencias médicas y triaje</li>
+                                    <li>Prácticas de enfermería y diagnóstico</li>
+                                </ul>
+                                <p>Los estudiantes de medicina adquieren experiencia clínica desde el primer año, reduciendo errores en la práctica profesional.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="ingenieria">
+                        <div class="tab-content-wrapper">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80" alt="Ingeniería con realidad virtual" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&q=80'">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Ingeniería sin límites</h3>
+                                <ul class="feature-list">
+                                    <li>Diseño y prototipado virtual</li>
+                                    <li>Sistemas de automatización industrial</li>
+                                    <li>Mantenimiento de maquinaria compleja</li>
+                                    <li>Sistemas eléctricos y de control</li>
+                                </ul>
+                                <p>Los futuros ingenieros trabajan con equipos y sistemas que serían imposibles de acceder en laboratorios tradicionales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="arquitectura">
+                        <div class="tab-content-wrapper">
+                            <div class="tab-image">
+                                <img src="https://images.pexels.com/photos/66128/pexels-photo-66128.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Arquitectura con realidad virtual" loading="lazy">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Arquitectura inmersiva</h3>
+                                <ul class="feature-list">
+                                    <li>Recorridos virtuales por proyectos</li>
+                                    <li>Análisis espacial y de iluminación</li>
+                                    <li>Presentación de propuestas a clientes</li>
+                                    <li>Urbanismo y planificación territorial</li>
+                                </ul>
+                                <p>Los estudiantes experimentan sus diseños a escala real antes de construir, mejorando la calidad de sus propuestas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="educacion">
+                        <div class="tab-content-wrapper">
+                            <div class="tab-image">
+                                <img src="https://images.pexels.com/photos/5905719/pexels-photo-5905719.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Educación con realidad virtual" loading="lazy">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Educación transformadora</h3>
+                                <ul class="feature-list">
+                                    <li>Historia y geografía interactiva</li>
+                                    <li>Visitas virtuales a museos y sitios históricos</li>
+                                    <li>Ciencias naturales y física experimental</li>
+                                    <li>Formación docente innovadora</li>
+                                </ul>
+                                <p>La VR hace que el aprendizaje sea memorable y significativo, aumentando la participación y retención de conocimientos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="empresa">
+                        <div class="tab-content-wrapper">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" alt="Capacitación corporativa con realidad virtual" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80'">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Capacitación corporativa</h3>
+                                <ul class="feature-list">
+                                    <li>Entrenamiento de seguridad industrial</li>
+                                    <li>Onboarding de nuevos empleados</li>
+                                    <li>Simulación de atención al cliente</li>
+                                    <li>Liderazgo y trabajo en equipo</li>
+                                </ul>
+                                <p>Las empresas reducen costos de capacitación mientras mejoran la efectividad y retención del aprendizaje.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor Section -->
+    <section class="section propuesta-valor">
+        <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>¿Por qué elegir VR Labs México?</h2>
+                <p>Beneficios tangibles para tu institución educativa</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="1.5">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Reducción de costos</h3>
+                    <p>Ahorra hasta 70% en inversión de laboratorios físicos. Un solo laboratorio VR reemplaza múltiples salas especializadas.</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Práctica sin riesgo</h3>
+                    <p>Los estudiantes cometen errores y aprenden sin consecuencias reales. El mejor entorno para desarrollar confianza profesional.</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="1.5">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3>Tecnología de vanguardia</h3>
+                    <p>Equipos y software de última generación. Tu institución se posiciona como líder en innovación educativa.</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Soporte completo</h3>
+                    <p>Instalación profesional, capacitación docente y soporte técnico continuo. Nos encargamos de todo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section class="section proceso" id="proceso">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Proceso de implementación</h2>
+                <p>De la evaluación a la puesta en marcha en 4 pasos simples</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <h3>Diagnóstico</h3>
+                        <p>Evaluamos tus necesidades, infraestructura actual y objetivos educativos para diseñar la solución ideal.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">2</div>
+                    <div class="timeline-content">
+                        <h3>Propuesta personalizada</h3>
+                        <p>Presentamos un plan a medida con equipos, software y contenidos específicos para tus programas académicos.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <h3>Instalación</h3>
+                        <p>Instalación profesional del hardware y configuración del software en tus instalaciones.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">4</div>
+                    <div class="timeline-content">
+                        <h3>Capacitación y soporte</h3>
+                        <p>Formación completa para docentes y administradores, con soporte técnico continuo incluido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="section testimonios">
+        <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Casos de éxito</h2>
+                <p>Lo que dicen nuestros clientes en México y LATAM</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-quote">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                            <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"La implementación del laboratorio VR transformó nuestra facultad de medicina. Los estudiantes ahora practican procedimientos complejos sin riesgo y su confianza ha aumentado notablemente."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=100&q=80" alt="Dr. Carlos Méndez" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Dr. Carlos Méndez</h4>
+                            <p>Decano, Facultad de Medicina - Universidad Nacional Autónoma de México</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-quote">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                            <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"Recuperamos la inversión en menos de 18 meses. El laboratorio VR nos permite ofrecer prácticas que antes costaban tres veces más."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80" alt="Ing. María González" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Ing. María González</h4>
+                            <p>Directora de Ingeniería - Pontificia Universidad Católica de Chile</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-quote">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00C4A7" stroke-width="2">
+                            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                            <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"El soporte de VR Labs México es excepcional. Desde la instalación hasta el seguimiento continuo, nos han acompañado en cada paso del proceso."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Arq. Roberto Silva" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Arq. Roberto Silva</h4>
+                            <p>Coordinador de Arquitectura - Universidad de Buenos Aires</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Preguntas frecuentes</h2>
+                <p>Información clave para decisores universitarios</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        <span>¿Cuál es el costo de implementar un laboratorio VR?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El costo varía según el tamaño y especificaciones del laboratorio. Configuraciones básicas comienzan desde $15,000 USD, mientras que laboratorios completos para facultades de medicina o ingeniería pueden superar los $100,000 USD. Ofrecemos opciones de financiamiento y modelos de leasing para adaptarnos a tu presupuesto.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        <span>¿Qué opciones de financiamiento ofrecen?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Colaboramos con instituciones financieras especializadas en el sector educativo para ofrecer planes de pago hasta 48 meses, opciones de renting y modelos de pago por uso. También podemos ayudarte a identificar fondos públicos y privados disponibles para innovación tecnológica en educación.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        <span>¿Cómo funciona el mantenimiento y soporte técnico?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Incluimos 12 meses de soporte técnico completo con todas las implementaciones. Después, ofrecemos planes de mantenimiento extendido que incluyen actualizaciones de software, soporte remoto 24/7 y visitas técnicas programadas. Nuestro tiempo de respuesta promedio es de 4 horas para incidentes críticos.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        <span>¿Es compatible con los sistemas LMS existentes?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, nuestra plataforma se integra con los principales sistemas de gestión del aprendizaje (LMS) como Moodle, Canvas, Blackboard y Canvas. Esto permite seguimiento de progreso, calificaciones y reportes automatizados directamente en tu sistema actual.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        <span>¿Cuánto tiempo toma la instalación completa?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Desde la firma del contrato, el proceso completo toma entre 4 a 8 semanas dependiendo de la complejidad del proyecto. Esto incluye diagnóstico, personalización de contenidos, instalación física y capacitación completa del personal docente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="contacto">
+        <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1559136555-730395cb5efc?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>¿Listo para llevar tu universidad al siguiente nivel?</h2>
+                <p>Agenda una demo gratuita y descubre cómo la Realidad Virtual puede transformar la experiencia educativa en tu institución.</p>
+            </div>
+            <form class="contact-form fade-in" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="institution">Institución</label>
+                        <input type="text" id="institution" name="institution" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="position">Cargo</label>
+                        <input type="text" id="position" name="position" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje (opcional)</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Solicitar demo gratuita</button>
+                <p class="form-notice">Te contactaremos en menos de 24 horas hábiles.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bg" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80');">
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">VR</span>Labs México
+                    </a>
+                    <p>Transformando la educación superior con tecnología de Realidad Virtual en México y LATAM.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#soluciones">Soluciones</a></li>
+                            <li><a href="#casos-uso">Casos de Uso</a></li>
+                            <li><a href="#proceso">Proceso</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li>info@vrlabsmexico.com</li>
+                            <li>+52 (55) 1234-5678</li>
+                            <li>Ciudad de México, México</li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Síguenos</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VR Labs México. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
